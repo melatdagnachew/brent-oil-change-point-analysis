@@ -1,0 +1,18 @@
+Date,Event,Category,Description,Expected_Impact,Primary_Source
+1990-08-02,Iraq invades Kuwait,Conflict,"Iraq invaded Kuwait, triggering the Gulf War and disrupting global oil supplies.",Increase,U.S. EIA
+1991-01-17,Operation Desert Storm,Conflict,"Coalition military operations began to liberate Kuwait, increasing uncertainty in oil markets.",Increase,U.S. EIA
+1997-07-02,Asian Financial Crisis,Economic,"Financial crisis reduced economic activity across Asia and lowered global oil demand.",Decrease,IMF
+1998-03-31,OPEC production cuts,OPEC,"OPEC announced coordinated production cuts to stabilize falling oil prices.",Increase,OPEC
+2001-09-11,September 11 attacks,Geopolitical,"Terrorist attacks in the United States created global economic uncertainty and reduced fuel demand.",Decrease,U.S. EIA
+2003-03-20,US-led invasion of Iraq,Conflict,"Military intervention in Iraq increased concerns about Middle East oil supply.",Increase,U.S. EIA
+2008-09-15,Global Financial Crisis,Economic,"Collapse of Lehman Brothers accelerated the global financial crisis and sharply reduced oil demand.",Decrease,IMF
+2010-12-18,Arab Spring,Political,"Political unrest spread across North Africa and the Middle East, threatening oil production.",Increase,IEA
+2011-02-15,Libyan Civil War,Conflict,"Conflict disrupted Libyan crude oil exports and tightened global supply.",Increase,IEA
+2014-11-27,OPEC maintains production,OPEC,"OPEC decided not to cut production despite oversupply, contributing to a major oil price decline.",Decrease,OPEC
+2016-11-30,OPEC+ production cut agreement,OPEC,"OPEC and major non-OPEC producers agreed to coordinated production cuts.",Increase,OPEC
+2018-11-05,US sanctions on Iran,Sanctions,"Reimposed U.S. sanctions targeted Iranian oil exports.",Increase,U.S. Department of State
+2020-03-08,Saudi Arabia–Russia price war,Market,"Negotiations between OPEC and Russia collapsed, leading to aggressive production increases.",Decrease,Reuters
+2020-03-11,COVID-19 declared a pandemic,Health,"The World Health Organization declared COVID-19 a global pandemic, causing an unprecedented collapse in oil demand.",Decrease,WHO
+2020-04-12,Historic OPEC+ production agreement,OPEC,"OPEC+ agreed to record production cuts of approximately 9.7 million barrels per day.",Increase,OPEC
+2022-02-24,Russia invades Ukraine,Conflict,"Russia's invasion disrupted global energy markets and increased supply concerns.",Increase,Reuters
+2022-09-05,OPEC+ production cut announcement,OPEC,"OPEC+ announced a production cut to support declining oil prices.",Increase,OPEC
